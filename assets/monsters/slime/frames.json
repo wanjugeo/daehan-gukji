@@ -1,0 +1,16 @@
+{
+  "설명": "슬라임 애니메이션 시트(개별 프레임 스프라이트 시트). 모든 파일의 프레임 크기가 같고, 발 위치(footY)와 가운데(centerX)가 같아서 프레임이 바뀌어도 슬라임이 튀지 않습니다.",
+  "frameWidth": 170,
+  "frameHeight": 63,
+  "centerX": 85,
+  "footY": 61,
+  "scale": "원본 시트를 0.4배로 줄여 만듦(원본은 보관, 덮어쓰지 않음)",
+  "facing": "idle·walk·hit·death는 왼쪽을 보는 그림. attack은 몸통 오른쪽으로 늘어나는 그림이라 게임에서 반대로 뒤집어 씀",
+  "files": {
+    "slime_idle.png": { "frames": 4, "size": "680x63", "anim": "slime_idle" },
+    "slime_walk.png": { "frames": 6, "size": "1020x63", "anim": "slime_walk" },
+    "slime_attack.png": { "frames": 6, "size": "1020x63", "anim": "slime_attack" },
+    "slime_hit.png": { "frames": 3, "size": "510x63", "anim": "slime_hit" },
+    "slime_death.png": { "frames": 6, "size": "1020x63", "anim": "slime_death" }
+  }
+}
